@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gadget Price Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <h1>Gadget Price Checker</h1>
+      <p class="sub">The price you actually pay, after bank offers.</p>
+    </div>
+    <div class="actions">
+      <label class="paid-mode" for="paid">Croma + Reliance
+        <select id="paid">
+          <option value="replay" selected>replay saved runs (free)</option>
+          <option value="live">live agents (~$0.50)</option>
+          <option value="off">skip</option>
+        </select>
+      </label>
+      <button id="run" class="primary" type="button">Run live lookup</button>
+      <button id="sample" type="button">Show sample</button>
+      <button id="outdir" type="button" class="ghost">Open out folder</button>
+    </div>
+  </header>
+
+  <section class="query" aria-label="Query">
+    <span class="chip" id="q-model">—</span>
+    <span class="chip" id="q-variant">—</span>
+    <span class="chip card" id="q-card">—</span>
+    <span class="badge" id="source" title="Where this data came from">—</span>
+  </section>
+
+  <section class="hero" id="hero" aria-live="polite">
+    <div class="hero-label">Cheapest landed price</div>
+    <div class="hero-price" id="hero-price">—</div>
+    <div class="hero-detail" id="hero-detail"></div>
+  </section>
+
+  <section class="table-wrap" aria-label="Comparison">
+    <table id="table">
+      <thead>
+        <tr>
+          <th>Store</th>
+          <th>Variant</th>
+          <th class="num">Selling</th>
+          <th>Best bank offer</th>
+          <th class="num">Landed</th>
+          <th class="num" id="th-card">With my card</th>
+          <th>How we got it</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+
+  <footer class="foot">
+    <div id="cost" class="cost"></div>
+    <details id="logbox">
+      <summary>Run log</summary>
+      <pre id="log"></pre>
+    </details>
+    <p class="fine">Prices and offers are read from each store at the time shown. Bank offers carry T&amp;Cs (minimum spend, card type) that were not opened; "up to" amounts are the stated maximum.</p>
+  </footer>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+{
+  "defaults": {
+    "product": "galaxy-s25-256",
+    "card": "HDFC",
+    "pincode": "400001"
+  },
+  "cards": [
+    "HDFC",
+    "ICICI",
+    "SBI",
+    "AXIS",
+    "KOTAK"
+  ],
+  "products": [
+    {
+      "id": "galaxy-s25-256",
+      "label": "Samsung Galaxy S25 · 12GB · 256GB",
+      "model": "Samsung Galaxy S25",
+      "storage": "256GB",
+      "ram": "12GB",
+      "search_text": "Samsung Galaxy S25 256GB",
+      "agent_name": "Samsung Galaxy S25 5G (256GB storage, 12GB RAM)",
+      "not_these": "the S25 Ultra, S25+, S25 Edge or S25 FE",
+      "variant": {
+        "must_include": [
+          "galaxy s25"
+        ],
+        "storage_pattern": "256\\s?gb",
+        "exclude_pattern": "s25\\s*(\\+|(ultra|plus|edge|fe)\\b)"
+      },
+      "replay_fixtures": {
+        "croma": "fixtures/croma.run.1555a6b9.json",
+        "reliance": "fixtures/reliance.run.61f27cad.json"
+      }
+    },
+    {
+      "id": "iphone-16-128",
+      "label": "Apple iPhone 16 · 128GB",
+      "model": "Apple iPhone 16",
+      "storage": "128GB",
+      "ram": null,
+      "search_text": "Apple iPhone 16 128GB",
+      "agent_name": "Apple iPhone 16 (128GB storage)",
+      "not_these": "the iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16 Plus or iPhone 16e",
+      "variant": {
+        "must_include": [
+          "iphone 16"
+        ],
+        "storage_pattern": "128\\s?gb",
+        "exclude_pattern": "iphone\\s*16\\s*(pro|plus|e\\b)"
+      },
+      "replay_fixtures": {}
+    },
+    {
+      "id": "oneplus-13-256",
+      "label": "OnePlus 13 · 12GB · 256GB",
+      "model": "OnePlus 13",
+      "storage": "256GB",
+      "ram": "12GB",
+      "search_text": "OnePlus 13 12GB 256GB",
+      "agent_name": "OnePlus 13 5G (12GB RAM, 256GB storage)",
+      "not_these": "the OnePlus 13R or OnePlus 13s",
+      "variant": {
+        "must_include": [
+          "oneplus 13"
+        ],
+        "storage_pattern": "256\\s?gb",
+        "exclude_pattern": "oneplus\\s*13\\s*(r|s)\\b"
+      },
+      "replay_fixtures": {}
+    }
+  ],
+  "sites": [
+    {
+      "id": "flipkart",
+      "label": "Flipkart",
+      "domain": "flipkart.com",
+      "tier": "fetch",
+      "product_url_pattern": "/p/itm",
+      "max_candidates": 3
+    },
+    {
+      "id": "amazon",
+      "label": "Amazon",
+      "domain": "amazon.in",
+      "tier": "fetch",
+      "product_url_pattern": "/dp/",
+      "max_candidates": 3
+    },
+    {
+      "id": "croma",
+      "label": "Croma",
+      "domain": "croma.com",
+      "tier": "agent_stealth",
+      "start_url": "https://www.croma.com/search/?text={search_q}",
+      "goal": "On the Croma search results page, find the {agent_name}, any colour, NOT {not_these}. If a pincode modal appears, set pincode {pincode} and continue. Click the product to open its page. Extract the exact title, the selling price in rupees BEFORE any bank, UPI or card offer (if the page shows only the MRP, report the MRP as the selling price; never report an 'effective price' or 'with all applicable offers' figure as the selling price), the MRP, the stock state, and every bank or card offer line verbatim (open the offers section or 'view all offers' if needed, up to 8 lines). Do NOT log in, do NOT add to cart, do NOT click Buy. If anything blocks you, report it in page_note instead of guessing.",
+      "note": "Paid browser agent; skipped in free-only runs."
+    },
+    {
+      "id": "reliance",
+      "label": "Reliance Digital",
+      "domain": "reliancedigital.in",
+      "tier": "agent_stealth",
+      "goal": "This is the Reliance Digital product page for the {agent_name}. Confirm the title is that exact model and storage, NOT {not_these}. If a pincode or location prompt appears, set pincode {pincode} and continue. If this colour is out of stock, pick another in-stock colour of the same storage variant on the page. Extract the exact title, the selling price in rupees BEFORE any bank, UPI or card offer (if the page shows only the MRP, report the MRP as the selling price; never report an 'effective price' or 'with all applicable offers' figure as the selling price), the MRP, the stock state, and every bank or card offer line verbatim (open the offers section or 'view all offers' if needed, up to 8 lines). Do NOT log in, do NOT add to cart, do NOT click Buy. If anything blocks you, report it in page_note instead of guessing.",
+      "note": "Paid browser agent; skipped in free-only runs.",
+      "start_url_by_search": true
+    }
+  ],
+  "agent_output_schema": {
+    "type": "object",
+    "properties": {
+      "product_title": {
+        "type": "string"
+      },
+      "selling_price": {
+        "type": "string"
+      },
+      "mrp": {
+        "type": "string"
+      },
+      "bank_offers": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "in_stock": {
+        "type": "string"
+      },
+      "page_note": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "product_title",
+      "selling_price"
+    ]
+  }
+}

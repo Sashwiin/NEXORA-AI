@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "query": {
+    "model": "Samsung Galaxy S25",
+    "storage": "256GB",
+    "ram": "12GB",
+    "card": "HDFC"
+  },
+  "run": {
+    "source": "sample",
+    "paid_mode": "replay",
+    "started_at": "2026-12-14T09:11:58.459Z",
+    "finished_at": "2026-12-14T09:12:05.854Z",
+    "paid_steps": 0,
+    "cost_usd": 0,
+    "note": "Flipkart/Amazon from the 14 Dec free run; Croma from stealth run 1555a6b9; Reliance from stealth run 61f27cad (replayed)."
+  },
+  "offers": [
+    {
+      "site": "flipkart",
+      "label": "Flipkart",
+      "url": "https://www.flipkart.com/samsung-galaxy-s25-5g-snapdragon-icyblue-256-gb/p/itmb4ce5781b8a3b",
+      "variant_title": "Samsung Galaxy S25 5G Snapdragon (Icyblue, 256 GB) (12 GB RAM)",
+      "selling_price": 91499,
+      "mrp": 114999,
+      "stock": "available",
+      "bank_offers": [
+        {
+          "bank": null,
+          "amount": 4000,
+          "type": "instant",
+          "up_to": false,
+          "text": "Bank offers: ₹4,000 off (page: \"Buy at ₹87,499\"). Card not named on the page; T&C not opened."
+        }
+      ],
+      "price_note": null,
+      "landed_price": 87499,
+      "arithmetic": "91499 - 4000 (bank not named)",
+      "landed_with_my_card": 91499,
+      "arithmetic_my_card": "91499 (no instant bank offer)",
+      "status": "ok",
+      "reason": null,
+      "extraction": {
+        "method": "search+fetch",
+        "tier": "free",
+        "steps": 0,
+        "cost_usd": 0,
+        "run_url": null,
+        "at": "2026-12-14T09:12:05.854Z",
+        "attempts": [
+          {
+            "url": "https://www.flipkart.com/samsung-galaxy-s25-5g-snapdragon-icyblue-256-gb/p/itmb4ce5781b8a3b",
+            "outcome": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "site": "amazon",
+      "label": "Amazon",
+      "url": "https://www.amazon.in/dp/B0H3FHXMFJ",
+      "variant_title": "Samsung Galaxy S25 5G (Mint, 256 GB) (12 GB RAM) | AI Smartphone | Premium Display | Advanced Camera | Powerful Performance | 5G Connectivity | Stylish Design",
+      "selling_price": 62800,
+      "mrp": 114999,
+      "stock": "buy box shown",
+      "bank_offers": [
+        {
+          "bank": "ICICI",
+          "amount": 1884,
+          "type": "cashback",
+          "up_to": true,
+          "text": "Upto ₹1,884.00 cashback as Amazon Pay Balance when you pay with Amazon Pay ICICI Bank Credit Cards"
+        },
+        {
+          "bank": "AXIS",
+          "amount": 1570,
+          "type": "instant",
+          "up_to": true,
+          "text": "Upto ₹1,570.00 discount on Axis Bank Credit Cards"
+        }
+      ],
+      "price_note": null,
+      "landed_price": 61230,
+      "arithmetic": "62800 - 1570 (AXIS, up to)",
+      "landed_with_my_card": 62800,
+      "arithmetic_my_card": "62800 (no instant bank offer)",
+      "status": "ok",
+      "reason": null,
+      "extraction": {
+        "method": "search+fetch",
+        "tier": "free",
+        "steps": 0,
+        "cost_usd": 0,
+        "run_url": null,
+        "at": "2026-12-14T09:12:03.616Z",
+        "attempts": [
+          {
+            "url": "https://www.amazon.in/dp/B0H3FHXMFJ",
+            "outcome": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "site": "croma",
+      "label": "Croma",
+      "url": "https://www.croma.com/search/?text=samsung%20galaxy%20s25",
+      "variant_title": "SAMSUNG Galaxy S25 5G (12GB RAM, 256GB, Navy)",
+      "selling_price": 80999,
+      "mrp": null,
+      "stock": "In Stock",
+      "bank_offers": [
+        {
+          "bank": "SBI",
+          "amount": 12000,
+          "type": "instant",
+          "up_to": false,
+          "basis": null,
+          "text": "Instant discount of Rs.12000 on SBI Bank Credit Card. Discounted price inclusive of cashback will be applied on Bank payment/OTP page, post clicking \"Proceed to pay\". Select offer under view all offer segment on payment page to avail the benefit. T&C Apply."
+        },
+        {
+          "bank": "ICICI",
+          "amount": 12000,
+          "type": "instant",
+          "up_to": false,
+          "basis": null,
+          "text": "Instant discount of Rs.12000 on ICICI Bank Credit Card. Discounted price inclusive of cashback will be applied on Bank payment/OTP page, post clicking \"Proceed to pay\". Select offer under view all offer segment on payment page to avail the benefit. T&C Apply."
+        },
+        {
+          "bank": "HDFC",
+          "amount": 12000,
+          "type": "instant",
+          "up_to": false,
+          "basis": null,
+          "text": "Instant discount of Rs.12000 on HDFC Bank Credit Card. Discounted price inclusive of cashback will be applied on Bank payment/OTP page, post clicking \"Proceed to pay\". Select offer under view all offer segment on payment page to avail the benefit. T&C Apply."
+        },
+        {
+          "bank": "AXIS",
+          "amount": 14000,
+          "type": "instant",
+          "up_to": false,
+          "basis": null,
+          "text": "Instant discount of Rs.14000 on AXIS Bank Credit Card. Discounted price inclusive of cashback will be applied on Bank payment/OTP page, post clicking \"Proceed to pay\". Select offer under view all offer segment on payment page to avail the benefit. T&C Apply."
+        },
+        {
+          "bank": "SBI",
+          "amount": 14000,
+          "type": "instant",
+          "up_to": false,
+          "basis": null,
+          "text": "Instant discount of Rs.14000 on SBI Bank Credit Card. Discounted price inclusive of cashback will be applied on Bank payment/OTP page, post clicking \"Proceed to pay\". Select offer under view all offer segment on payment page to avail the benefit. T&C Apply."
+        }
+      ],
+      "price_note": null,
+      "landed_price": 66999,
+      "arithmetic": "80999 - 14000 (AXIS)",
+      "landed_with_my_card": 68999,
+      "arithmetic_my_card": "80999 - 12000 (HDFC)",
+      "status": "ok",
+      "reason": null,
+      "extraction": {
+        "method": "agent_stealth",
+        "tier": "paid",
+        "steps": 0,
+        "cost_usd": 0,
+        "run_url": "https://agent.tinyfish.ai/runs/1555a6b9-ea9f-4c1a-a2f0-357553d78681",
+        "at": "2026-12-14T07:36:42.735Z",
+        "attempts": [
+          {
+            "url": "https://www.croma.com/search/?text=samsung%20galaxy%20s25",
+            "outcome": "ok"
+          }
+        ],
+        "replayed_from": "croma.agent.json",
+        "agent_note": "Product page loaded successfully after setting pincode. No MRP or strikethrough price is visible on the page — only the selling price of ₹80,999.00 (Incl. all Taxes) is shown. The Add to Cart and Buy Now buttons were active, confirming the item is in stock. The page lists 8 bank offers total under 'Super Savings (8 OFFERS)'; the first 6 are provided above verbatim.",
+        "original_steps": 14
+      }
+    },
+    {
+      "site": "reliance",
+      "label": "Reliance Digital",
+      "url": "https://www.reliancedigital.in/product/samsung-galaxy-s25-5g-256-gb-12-gb-ram-navy-mobile-phone-m6ao1k-8852481",
+      "variant_title": "Samsung Galaxy S25 5G 256 GB, 12 GB RAM, Navy, Mobile Phone",
+      "selling_price": 84999,
+      "mrp": null,
+      "stock": "in stock (>8)",
+      "bank_offers": [
+        {
+          "bank": "UPI",
+          "amount": 8500,
+          "type": "instant",
+          "up_to": false,
+          "basis": "store's effective price ₹76499",
+          "text": "Pay with UPI & Get 10% up to Rs. 10000 Instant Discount — Effective Price: ₹76,499.10"
+        },
+        {
+          "bank": "PUNJAB NATIONAL",
+          "amount": 5000,
+          "type": "instant",
+          "up_to": false,
+          "basis": "store's effective price ₹79999",
+          "text": "7.5% Instant Discount with Punjab National Bank Credit Card — Effective Price: ₹79,999.00"
+        }
+      ],
+      "price_note": "agent reported ₹76499, which is the price after an offer; the page charges MRP ₹84999 before offers",
+      "landed_price": 76499,
+      "arithmetic": "84999 - 8500 (UPI; store's effective price ₹76499)",
+      "landed_with_my_card": 84999,
+      "arithmetic_my_card": "84999 (no instant bank offer)",
+      "status": "ok",
+      "reason": null,
+      "extraction": {
+        "method": "agent_stealth",
+        "tier": "paid",
+        "steps": 0,
+        "cost_usd": 0,
+        "run_url": "https://agent.tinyfish.ai/runs/61f27cad-82d5-4414-939d-b65ee85c5c8f",
+        "at": "2026-12-14T09:09:23.863Z",
+        "attempts": [
+          {
+            "url": "https://www.reliancedigital.in/product/samsung-galaxy-s25-5g-256-gb-12-gb-ram-navy-mobile-phone-m6ao1k-8852481",
+            "outcome": "ok"
+          }
+        ],
+        "replayed_from": "reliance.agent.json",
+        "agent_note": "No blocking issue encountered. Title confirmed as 'Samsung Galaxy S25 5G 256 GB, 12 GB RAM, Navy, Mobile Phone' — it is the plain S25 5G, NOT S25 Ultra / S25+ / S25 Edge / S25 FE (Specifications tab also lists Series: Galaxy, Model: S25, Colour: Navy, Internal Storage: 256 GB). Pincode field in the Delivery section was already set to 400001; delivery shows 'FREE Delivery by 16th Dec' / 'Standard - Delivery by 16th Dec', so the Navy 256 GB variant is purchasable and no colour switch was needed. Stock: the page carries no literal 'In Stock'/'Out of Stock' label — it shows the badge 'NEWLY_LAUNCHED', active 'Add to Cart' and 'Buy Now' buttons and a delivery-by date, i.e. in stock / available. COD status shown: 'COD Not Available'. Price block on the PDP shows only 'MRP ₹84,999.00'; the offers accordion header shows '₹76,499.00 with all applicable Offers'. The 'Best Price Breakdown' modal states: Total Price ₹84,999.00 (Inclusive of all taxes); Bank Offer (Bank EMI Best Offer) - ₹8,500.00; Net Effective Price ₹76,499.00. Other verbatim lines: 'No Cost EMI Available from ₹14,166.50 /- per month.'; 'Save maximum with Pay with UPI & Get 10% up to Rs. 10000 Instant Discount / Pay with UPI & Get 10% up to Rs. 10000 Instant Discount Card.'; 'Bank offers can only be applied at payments.' EMI offer cards (Payment Offers > EMI Offers): HDFC BANK CREDIT CARD - No Cost EMI ₹14,166.50/6m (Effective Price ₹84,999.00); SBI BANK CREDIT CARD - No Cost EMI ₹14,166.50/6m (₹84,999.00); ICICI BANK CREDIT CARD - No Cost EMI ₹14,166.50/6m (₹84,999.00); HDFC BANK CREDIT CARD - No Cost EMI ₹28,333.00/3m (₹84,999.00); SBI BANK CREDIT CARD - No Cost EMI ₹28,333.00/3m (₹84,999.00). In the offers modal, HDFC BANK CREDIT CARD is tagged 'Best EMI offer / No Cost EMI / Credit Card' with 'No Cost EMI starting from ₹14,167/month' (3-month plan ₹28,333.00 x 3 months, interest 0, interest discount ₹2,217.26, total payable ₹84,999.00; 6-month plan ₹14,166.50 x 6 months, interest discount ₹3,829.71, total payable ₹84,999.00, marked 'Best Deal'). Did not log in, did not add to cart, did not click Buy.",
+        "original_steps": 16
+      }
+    }
+  ],
+  "cheapest": "amazon"
+}

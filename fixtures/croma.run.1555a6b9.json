@@ -1,0 +1,29 @@
+{
+  "status": "COMPLETED",
+  "run_id": "1555a6b9-ea9f-4c1a-a2f0-357553d78681",
+  "result": {
+    "product_title": "SAMSUNG Galaxy S25 5G (12GB RAM, 256GB, Navy)",
+    "selling_price": "₹80,999.00",
+    "mrp": "Not displayed on page (no MRP or strikethrough price shown)",
+    "bank_offers": [
+      "Get up to 5% NeuCoins on select products with the Tata Neu HDFC & Tata Neu SBI Bank Credit Card (5% on Infinity variant and 2% on Plus variant). Offer valid on full‑swipe purchases across all Tata Neu and Croma channels. T&Cs apply.",
+      "Instant discount of Rs.12000 on SBI Bank Credit Card. Discounted price inclusive of cashback will be applied on Bank payment/OTP page, post clicking \"Proceed to pay\". Select offer under view all offer segment on payment page to avail the benefit. T&C Apply.",
+      "Instant discount of Rs.12000 on ICICI Bank Credit Card. Discounted price inclusive of cashback will be applied on Bank payment/OTP page, post clicking \"Proceed to pay\". Select offer under view all offer segment on payment page to avail the benefit. T&C Apply.",
+      "Instant discount of Rs.12000 on HDFC Bank Credit Card. Discounted price inclusive of cashback will be applied on Bank payment/OTP page, post clicking \"Proceed to pay\". Select offer under view all offer segment on payment page to avail the benefit. T&C Apply.",
+      "Instant discount of Rs.14000 on AXIS Bank Credit Card. Discounted price inclusive of cashback will be applied on Bank payment/OTP page, post clicking \"Proceed to pay\". Select offer under view all offer segment on payment page to avail the benefit. T&C Apply.",
+      "Instant discount of Rs.14000 on SBI Bank Credit Card. Discounted price inclusive of cashback will be applied on Bank payment/OTP page, post clicking \"Proceed to pay\". Select offer under view all offer segment on payment page to avail the benefit. T&C Apply."
+    ],
+    "in_stock": "In Stock",
+    "page_note": "Product page loaded successfully after setting pincode. No MRP or strikethrough price is visible on the page — only the selling price of ₹80,999.00 (Incl. all Taxes) is shown. The Add to Cart and Buy Now buttons were active, confirming the item is in stock. The page lists 8 bank offers total under 'Super Savings (8 OFFERS)'; the first 6 are provided above verbatim."
+  },
+  "error": null,
+  "num_of_steps": 14,
+  "started_at": "2026-12-14T07:35:03.821Z",
+  "finished_at": "2026-12-14T07:36:42.735Z",
+  "run_url": "https://agent.tinyfish.ai/runs/1555a6b9-ea9f-4c1a-a2f0-357553d78681",
+  "_gpc": {
+    "product": "galaxy-s25-256",
+    "url": "https://www.croma.com/search/?text=samsung%20galaxy%20s25",
+    "pincode": "400001"
+  }
+}

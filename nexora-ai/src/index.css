@@ -1,0 +1,54 @@
+
+/* Fonts bundled locally (was Google Fonts): the exe must look right with no internet. */
+@import "@fontsource/dm-sans/latin-400.css";
+@import "@fontsource/dm-sans/latin-500.css";
+@import "@fontsource/dm-sans/latin-600.css";
+@import "@fontsource/dm-sans/latin-700.css";
+@import "@fontsource/dm-sans/latin-800.css";
+@import "@fontsource/playfair-display/latin-500-italic.css";
+@import "@fontsource/playfair-display/latin-600-italic.css";
+
+@import "tailwindcss";
+
+/* Make Tailwind's font-serif the Playfair the design imports. */
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+}
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  background: #030509;
+  color: white;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #030509;
+  color: white;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button, a {
+  cursor: pointer;
+}
+
+::selection {
+  background: #D7FF38;
+  color: #030509;
+}

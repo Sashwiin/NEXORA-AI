@@ -1,0 +1,40 @@
+{
+  "name": "gadget-price-checker",
+  "productName": "Gadget Price Checker",
+  "version": "0.1.0",
+  "description": "True landed price of a phone across Amazon, Flipkart, Croma and Reliance Digital, via TinyFish.",
+  "main": "app/main.js",
+  "private": true,
+  "scripts": {
+    "start": "npm run build:ui && electron .",
+    "start:fast": "electron .",
+    "build:ui": "npm --prefix nexora-ai run build",
+    "lookup": "node src/lookup.js out",
+    "dist": "npm run build:ui && electron-builder --win portable"
+  },
+  "build": {
+    "appId": "dev.hackathon.gadgetpricechecker",
+    "productName": "Gadget Price Checker",
+    "files": [
+      "app/**",
+      "src/**",
+      "sites.json",
+      "fixtures/**",
+      "package.json",
+      "nexora-ai/dist/**"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "portable"
+    },
+    "portable": {
+      "artifactName": "GadgetPriceChecker-${version}.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  }
+}

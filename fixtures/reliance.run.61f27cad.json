@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETED",
+  "run_id": "61f27cad-82d5-4414-939d-b65ee85c5c8f",
+  "result": {
+    "product_title": "Samsung Galaxy S25 5G 256 GB, 12 GB RAM, Navy, Mobile Phone",
+    "selling_price": "₹76,499.00",
+    "mrp": "₹84,999.00",
+    "bank_offers": [
+      "Pay with UPI & Get 10% up to Rs. 10000 Instant Discount — Effective Price: ₹76,499.10",
+      "7.5% Instant Discount with Punjab National Bank Credit Card — Effective Price: ₹79,999.00",
+      "Pay with UPI & Get 10% up to Rs. 10000 Instant Discount — Effective Price: ₹76,499.10 (duplicate listing in the offers modal)"
+    ],
+    "in_stock": ">8",
+    "page_note": "No blocking issue encountered. Title confirmed as 'Samsung Galaxy S25 5G 256 GB, 12 GB RAM, Navy, Mobile Phone' — it is the plain S25 5G, NOT S25 Ultra / S25+ / S25 Edge / S25 FE (Specifications tab also lists Series: Galaxy, Model: S25, Colour: Navy, Internal Storage: 256 GB). Pincode field in the Delivery section was already set to 400001; delivery shows 'FREE Delivery by 16th Dec' / 'Standard - Delivery by 16th Dec', so the Navy 256 GB variant is purchasable and no colour switch was needed. Stock: the page carries no literal 'In Stock'/'Out of Stock' label — it shows the badge 'NEWLY_LAUNCHED', active 'Add to Cart' and 'Buy Now' buttons and a delivery-by date, i.e. in stock / available. COD status shown: 'COD Not Available'. Price block on the PDP shows only 'MRP ₹84,999.00'; the offers accordion header shows '₹76,499.00 with all applicable Offers'. The 'Best Price Breakdown' modal states: Total Price ₹84,999.00 (Inclusive of all taxes); Bank Offer (Bank EMI Best Offer) - ₹8,500.00; Net Effective Price ₹76,499.00. Other verbatim lines: 'No Cost EMI Available from ₹14,166.50 /- per month.'; 'Save maximum with Pay with UPI & Get 10% up to Rs. 10000 Instant Discount / Pay with UPI & Get 10% up to Rs. 10000 Instant Discount Card.'; 'Bank offers can only be applied at payments.' EMI offer cards (Payment Offers > EMI Offers): HDFC BANK CREDIT CARD - No Cost EMI ₹14,166.50/6m (Effective Price ₹84,999.00); SBI BANK CREDIT CARD - No Cost EMI ₹14,166.50/6m (₹84,999.00); ICICI BANK CREDIT CARD - No Cost EMI ₹14,166.50/6m (₹84,999.00); HDFC BANK CREDIT CARD - No Cost EMI ₹28,333.00/3m (₹84,999.00); SBI BANK CREDIT CARD - No Cost EMI ₹28,333.00/3m (₹84,999.00). In the offers modal, HDFC BANK CREDIT CARD is tagged 'Best EMI offer / No Cost EMI / Credit Card' with 'No Cost EMI starting from ₹14,167/month' (3-month plan ₹28,333.00 x 3 months, interest 0, interest discount ₹2,217.26, total payable ₹84,999.00; 6-month plan ₹14,166.50 x 6 months, interest discount ₹3,829.71, total payable ₹84,999.00, marked 'Best Deal'). Did not log in, did not add to cart, did not click Buy."
+  },
+  "error": null,
+  "num_of_steps": 16,
+  "started_at": "2026-12-14T09:04:49.925Z",
+  "finished_at": "2026-12-14T09:09:23.863Z",
+  "run_url": "https://agent.tinyfish.ai/runs/61f27cad-82d5-4414-939d-b65ee85c5c8f",
+  "_gpc": {
+    "product": "galaxy-s25-256",
+    "url": "https://www.reliancedigital.in/product/samsung-galaxy-s25-5g-256-gb-12-gb-ram-navy-mobile-phone-m6ao1k-8852481",
+    "pincode": "400001"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+out/
+/*.png
+nexora-ai/node_modules/
+nexora-ai/dist/
+*.log
+.env
+.env.*
